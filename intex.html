@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Billing System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>Simple Billing System</h1>
+
+<input type="text" id="item" placeholder="Item Name">
+<input type="number" id="price" placeholder="Price">
+<input type="number" id="qty" placeholder="Quantity">
+
+<button onclick="addItem()">Add</button>
+
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Price</th>
+<th>Qty</th>
+<th>Total</th>
+</tr>
+</thead>
+
+<tbody id="list"></tbody>
+</table>
+
+<h2 id="grandTotal">Total: 0</h2>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
